@@ -1,5 +1,8 @@
 # Niri with HDR and Dolby Vision support
 
+**Warning: These codes are all vibe coded, use it at your own risk**
+---
+
 This branch supports HDR and Dolby Vision, and is optimized for gaming.
 
 It must be used with [sukanka/smithay](https://github.com/sukanka/smithay); please place `niri` and `smithay` under the same directory before compiling.
