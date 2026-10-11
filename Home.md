@@ -55,3 +55,7 @@ debug {
    Enables an experimental optimization for HDR outputs, particularly on NVIDIA. It moves the final HDR PQ encoding to the display controller’s gamma lookup table, allowing eligible fullscreen windows to use **direct scanout**—displaying the application’s buffer without compositor rendering.
 
    A hardware cursor can remain visible, but a cursor rendered by the compositor prevents this path. Possible tradeoffs include banding in dark gradients and temporarily deferred night-light adjustments. HDR must be enabled separately; this flag does not enable it. 
+
+## Inspiration
+
+This fork is inspired by the `spicy-main` branch at [losnoco/niri](https://github.com/losnoco/niri/tree/spicy-main) and the `spicy-master` branch at [losnoco/smithay](https://github.com/losnoco/smithay/tree/spicy-master)
